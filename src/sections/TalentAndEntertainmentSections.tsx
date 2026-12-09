@@ -19,7 +19,6 @@ const ENTERTAINMENT_IDS = [
   'halim',
   'ahmed-karim',
   'heikal-twins',
-  'kiro',
   'bebeto',
   'kahraba',
   'tamer-el-gayar',
