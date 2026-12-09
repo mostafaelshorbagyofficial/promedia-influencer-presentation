@@ -318,63 +318,63 @@ export function CapabilitiesAndClosingSections({
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
                 {[
                   {
-                    src: '/assets/media/group-platform.jpg',
-                    caption: isAr ? 'كواليس التصوير في المحطات الأوروبية' : 'Behind the Scenes — European Rail Shoot',
+                    src: '/assets/creators/mohamed-el-hagan.jpg',
+                    caption: isAr ? 'محمد الهجان — ProMedia' : 'Mohamed El Hagan — ProMedia',
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/media/group-snow-duo.jpg',
-                    caption: isAr ? 'لقطات ميدانية من الرحلات الشتوية' : 'On-Location Winter Travel Shoot',
+                    src: '/assets/creators/karim-el-shazly.jpg',
+                    caption: isAr ? 'كريم الشاذلي — الإدارة والأسرة' : 'Karim El Shazly — Management & Family',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/creators/ali-ghozlan.jpg',
+                    caption: isAr ? 'علي غزلان — الأعمال والقطاع الصحي' : 'Ali Ghozlan — Business & Healthcare',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/creators/nesma-khedr.jpg',
+                    caption: isAr ? 'نسمة خضر — الأسرة وأسلوب الحياة' : 'Nesma Khedr — Family & Lifestyle',
                     letterboxed: false,
                   },
                   {
                     src: '/assets/media/group-train-station.jpg',
-                    caption: isAr ? 'محمد الهجان والزوزات في جولة التصوير' : 'Mohamed El Hagan & El Zozaat on Tour',
+                    caption: isAr ? 'كواليس التصوير الميداني — ProMedia' : 'On-Location Field Production — ProMedia',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/creators/amr-sherif.jpg',
+                    caption: isAr ? 'عمرو شريف — الطعام والمطاعم' : 'Amr Sherif — Food & Restaurants',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/creators/karim-el-sayed.jpg',
+                    caption: isAr ? 'كريم السيد — السفر والسياحة' : 'Kareem El Sayed — Travel & Tourism',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/creators/heikal-twins.jpg',
+                    caption: isAr ? 'هيكل توينز — الترفيه والكوميديا' : 'Heikal Twins — Entertainment & Comedy',
                     letterboxed: false,
                   },
                   {
                     src: '/assets/media/elzozaat-airport.jpg',
-                    caption: isAr ? 'انطلاق الرحلات والتغطيات الدولية' : 'International Travel Production Launch',
+                    caption: isAr ? 'الزوزات — انطلاق جولات التصوير' : 'El Zozaat — International Shoot Departure',
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/media/group-cablecar.jpg',
-                    caption: isAr ? 'تجارب السفر والمغامرات الجبلية' : 'Alpine Cable Car Production Experience',
-                    letterboxed: true,
-                  },
-                  {
-                    src: '/assets/media/group-flight.jpg',
-                    caption: isAr ? 'توثيق الرحلات الجوية والتجارب' : 'In-Flight Travel Storytelling',
-                    letterboxed: true,
-                  },
-                  {
-                    src: '/assets/media/group-mountain.jpg',
-                    caption: isAr ? 'تصوير ميداني في الوجهات الشتوية' : 'Winter Destination Production',
-                    letterboxed: true,
-                  },
-                  {
-                    src: '/assets/media/elhagan-snowmobile.jpg',
-                    caption: isAr ? 'محمد الهجان في مغامرة شتوية' : 'Mohamed El Hagan — Winter Adventure',
-                    letterboxed: true,
-                  },
-                  {
-                    src: '/assets/media/group-road.jpg',
-                    caption: isAr ? 'تصوير مشترك لفريق ProMedia' : 'Joint ProMedia Field Production',
-                    letterboxed: true,
-                  },
-                  {
-                    src: '/assets/media/group-airport-selfie.jpg',
-                    caption: isAr ? 'الزوزات ومحمد الهجان في المطار' : 'El Zozaat & Mohamed El Hagan at the Terminal',
-                    letterboxed: true,
-                  },
-                  {
-                    src: '/assets/media/elzozaat-portrait.jpg',
-                    caption: isAr ? 'الزوزات — شبكة صناع محتوى ProMedia' : 'El Zozaat — ProMedia Creator Network',
+                    src: '/assets/creators/sara-abdel-salam.jpg',
+                    caption: isAr ? 'سارة عبد السلام — الطعام والمطبخ' : 'Sara Abdel Salam — Food & Culinary',
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/creators/mohamed-el-hagan.jpg',
-                    caption: isAr ? 'محمد الهجان — ProMedia' : 'Mohamed El Hagan — ProMedia',
+                    src: '/assets/creators/ahmed-badawy.jpg',
+                    caption: isAr ? 'أحمد بدوي — السفر والاستكشاف' : 'Ahmed Badawy — Travel & Exploration',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/media/group-snow-duo.jpg',
+                    caption: isAr ? 'كواليس الرحلات الشتوية — ProMedia' : 'Winter Travel Production — ProMedia',
                     letterboxed: false,
                   },
                 ].map((media) => (
