@@ -169,6 +169,8 @@ export const CREATORS: Record<string, CreatorProfile> = {
     nameEn: 'Marina',
     initialsAr: 'مر',
     initialsEn: 'MR',
+    socialUrl: 'https://www.tiktok.com/@marina_ukranian_girl',
+    socialPlatform: 'TikTok',
     specialtyAr: 'السفر والسياحة والتجارب',
     specialtyEn: 'Travel & Experiences',
   },
@@ -230,15 +232,23 @@ export const CREATORS: Record<string, CreatorProfile> = {
     nameEn: 'Amr Olo',
     initialsAr: 'عأ',
     initialsEn: 'AO',
+    photo: '/assets/creators/amr-olo.jpg',
+    photoPosition: 'center 20%',
+    socialUrl: 'https://www.tiktok.com/@omarelomostafa1',
+    socialPlatform: 'TikTok',
     specialtyAr: 'الترفيه والكوميديا',
     specialtyEn: 'Entertainment & Comedy',
   },
-  'karim-shad-el-habl': {
-    id: 'karim-shad-el-habl',
-    nameAr: 'كريم شد الحبل',
-    nameEn: 'Karim Shad El Habl',
-    initialsAr: 'كح',
-    initialsEn: 'KH',
+  'shad-el-habl': {
+    id: 'shad-el-habl',
+    nameAr: 'استديوهات شد الحبل',
+    nameEn: 'Shad El Habl Studios',
+    initialsAr: 'شح',
+    initialsEn: 'SH',
+    photo: '/assets/creators/shad-el-habl.jpg',
+    photoPosition: 'center center',
+    socialUrl: 'https://www.tiktok.com/@shadaalhabl',
+    socialPlatform: 'TikTok',
     specialtyAr: 'الترفيه والكوميديا',
     specialtyEn: 'Entertainment & Comedy',
   },
@@ -250,21 +260,8 @@ export const CREATORS: Record<string, CreatorProfile> = {
     initialsEn: 'HL',
     photo: '/assets/creators/halim.jpg',
     photoPosition: 'center 20%',
-    socialUrl: 'https://www.instagram.com/halimo14/',
-    socialPlatform: 'Instagram',
-    specialtyAr: 'الترفيه والكوميديا',
-    specialtyEn: 'Entertainment & Comedy',
-  },
-  'kiro': {
-    id: 'kiro',
-    nameAr: 'كيرو فوزي',
-    nameEn: 'Kiro Fawzy',
-    initialsAr: 'كف',
-    initialsEn: 'KF',
-    photo: '/assets/creators/kiro-fawzy.jpg',
-    photoPosition: 'center 22%',
-    socialUrl: 'https://www.instagram.com/kiro_fawzy/',
-    socialPlatform: 'Instagram',
+    socialUrl: 'https://www.tiktok.com/@haleem_official1',
+    socialPlatform: 'TikTok',
     specialtyAr: 'الترفيه والكوميديا',
     specialtyEn: 'Entertainment & Comedy',
   },
@@ -331,15 +328,6 @@ export const CREATORS: Record<string, CreatorProfile> = {
     specialtyAr: 'السياحة والتراث والتجارب',
     specialtyEn: 'Tourism & Cultural Heritage',
   },
-  'amgad-gamal-hassan': {
-    id: 'amgad-gamal-hassan',
-    nameAr: 'أمجد جمال حسن',
-    nameEn: 'Amgad Gamal Hassan',
-    initialsAr: 'أج',
-    initialsEn: 'AH',
-    specialtyAr: 'السفر والسياحة',
-    specialtyEn: 'Travel & Tourism',
-  },
   'amr-el-agizy': {
     id: 'amr-el-agizy',
     nameAr: 'عمرو العجيزي',
@@ -379,14 +367,18 @@ export const CREATORS: Record<string, CreatorProfile> = {
     specialtyAr: 'الأسرة والعلاقات',
     specialtyEn: 'Family & Relationships',
   },
-  'moniry': {
-    id: 'moniry',
-    nameAr: 'منيري',
-    nameEn: 'Moniry',
-    initialsAr: 'من',
-    initialsEn: 'MN',
-    specialtyAr: 'الأسرة وأسلوب الحياة',
-    specialtyEn: 'Family & Lifestyle',
+  'nadia-el-sayed': {
+    id: 'nadia-el-sayed',
+    nameAr: 'نادية السيد',
+    nameEn: 'Nadia El Sayed',
+    initialsAr: 'نس',
+    initialsEn: 'NS',
+    photo: '/assets/creators/nadia-el-sayed.jpg',
+    photoPosition: 'center 18%',
+    socialUrl: 'https://www.youtube.com/@Nadiaelsayed',
+    socialPlatform: 'YouTube',
+    specialtyAr: 'الطعام والمطبخ والوصفات',
+    specialtyEn: 'Food, Cooking & Culinary Content',
   },
   'moneesh': {
     id: 'moneesh',
@@ -427,39 +419,66 @@ export const CREATORS: Record<string, CreatorProfile> = {
   },
 };
 
-export const PRIMARY_CREATOR_ID = 'mohamed-el-hagan' as const;
+export const PRIORITY_CREATOR_ORDER = [
+  'mohamed-el-hagan',
+  'karim-el-shazly',
+  'ali-ghozlan',
+] as const;
 
 /**
  * Consistent sorting rule across the entire presentation:
- * Whenever Mohamed El Hagan appears in any creator roster, gallery, or category,
- * he is always placed first (#1) while preserving the relative order of all other creators
- * and preventing duplicates.
+ * - Deduplicates creator IDs.
+ * - Optional section-level lead creator (`pinFirstId`, e.g. Nesma Khedr in Family & Lifestyle,
+ *   Mohamed Salah in Food & Restaurants).
+ * - Enforces global top priority order:
+ *   1. Mohamed El Hagan -> 2. Karim El Shazly -> 3. Ali Ghozlan
+ *   whenever those creators appear, while preserving the relative order of all remaining creators.
  */
-export function prioritizeCreatorRoster<T extends string>(ids: readonly T[]): T[] {
+export function prioritizeCreatorRoster<T extends string>(
+  ids: readonly T[],
+  pinFirstId?: T
+): T[] {
   const unique = Array.from(new Set(ids));
-  const idx = unique.indexOf(PRIMARY_CREATOR_ID as T);
-  if (idx <= 0) return unique;
-  return [unique[idx], ...unique.slice(0, idx), ...unique.slice(idx + 1)];
+  const result: T[] = [];
+
+  if (pinFirstId && unique.includes(pinFirstId)) {
+    result.push(pinFirstId);
+  }
+
+  for (const priorityId of PRIORITY_CREATOR_ORDER) {
+    const id = priorityId as T;
+    if (unique.includes(id) && !result.includes(id)) {
+      result.push(id);
+    }
+  }
+
+  for (const id of unique) {
+    if (!result.includes(id)) {
+      result.push(id);
+    }
+  }
+
+  return result;
 }
 
 export const FEATURED_GALLERY_ONE = prioritizeCreatorRoster([
-  'el-zozaat',
   'mohamed-el-hagan',
+  'karim-el-shazly',
+  'ali-ghozlan',
+  'el-zozaat',
   'karim-el-sayed',
   'ahmed-badawy',
   'nesma-khedr',
-  'karim-el-shazly',
   'amr-sherif',
-  'mohamed-salah',
 ] as const);
 
 export const FEATURED_GALLERY_TWO = prioritizeCreatorRoster([
+  'mohamed-salah',
   'heikal-twins',
   'bebeto',
   'marina',
   'ahmed-karim',
   'kabro-fawzy',
-  'ali-ghozlan',
   'ahlam-mohamed-osama',
   'amr-olo',
 ] as const);

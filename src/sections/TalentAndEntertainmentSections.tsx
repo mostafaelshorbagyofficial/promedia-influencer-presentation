@@ -16,7 +16,7 @@ interface Props {
 
 const ENTERTAINMENT_IDS = prioritizeCreatorRoster([
   'el-zozaat',
-  'karim-shad-el-habl',
+  'shad-el-habl',
   'halim',
   'ahmed-karim',
   'heikal-twins',
@@ -28,36 +28,42 @@ const ENTERTAINMENT_IDS = prioritizeCreatorRoster([
 ]);
 
 const TRAVEL_IDS = prioritizeCreatorRoster([
+  'mohamed-el-hagan',
   'el-zozaat',
   'karim-el-sayed',
   'ahmed-badawy',
   'mohamed-el-hady',
   'moneim-el-qersh',
   'asmaa-raouf',
-  'amgad-gamal-hassan',
   'amr-el-agizy',
   'marina',
   'nesma-khedr',
-  'mohamed-el-hagan',
 ]);
 
-const FAMILY_IDS = prioritizeCreatorRoster([
-  'el-zozaat',
-  'mahmoud-helail',
-  'ahlam-mohamed-osama',
-  'ahmed-ibrahim-wife',
-  'moniry',
-  'nesma-khedr',
-  'karim-el-shazly',
-]);
+const FAMILY_IDS = prioritizeCreatorRoster(
+  [
+    'nesma-khedr',
+    'el-zozaat',
+    'mahmoud-helail',
+    'ahlam-mohamed-osama',
+    'ahmed-ibrahim-wife',
+    'nadia-el-sayed',
+    'karim-el-shazly',
+  ],
+  'nesma-khedr'
+);
 
-const FOOD_IDS = prioritizeCreatorRoster([
-  'amr-sherif',
-  'moneesh',
-  'tamer-el-gayar',
-  'zizo',
-  'mohamed-salah',
-]);
+const FOOD_IDS = prioritizeCreatorRoster(
+  [
+    'mohamed-salah',
+    'amr-sherif',
+    'moneesh',
+    'tamer-el-gayar',
+    'zizo',
+    'nadia-el-sayed',
+  ],
+  'mohamed-salah'
+);
 
 export function TalentAndEntertainmentSections({ lang, content }: Props) {
   const isAr = lang === 'ar';

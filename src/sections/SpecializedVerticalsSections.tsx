@@ -18,12 +18,12 @@ interface Props {
 
 const BUSINESS_IDS = prioritizeCreatorRoster([
   'mohamed-el-hagan',
-  'ali-ghozlan',
   'karim-el-shazly',
+  'ali-ghozlan',
 ]);
 const EDUCATION_IDS = prioritizeCreatorRoster([
-  'karim-el-shazly',
   'mohamed-el-hagan',
+  'karim-el-shazly',
   'ali-ghozlan',
 ]);
 const MEDICAL_IDS = prioritizeCreatorRoster([
