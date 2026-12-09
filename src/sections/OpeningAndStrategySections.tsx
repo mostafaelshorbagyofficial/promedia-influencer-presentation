@@ -103,9 +103,9 @@ export function OpeningAndStrategySections({
       >
         <div className="mx-auto max-w-[1320px]">
           <Reveal>
-            <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16 items-start">
+            <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14 items-start">
               {/* Narrative Column */}
-              <div className="lg:col-span-7">
+              <div className="lg:col-span-8">
                 <div className="flex items-center gap-3 mb-4">
                   <span className="font-mono text-xs font-bold text-[#9A7A3A]">02</span>
                   <span className="h-[1px] w-8 bg-[#C8A45D]" />
@@ -125,45 +125,29 @@ export function OpeningAndStrategySections({
                     </p>
                   ))}
                 </div>
-
-                {/* Experience & Presence Strip */}
-                <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-[#0D1321]/10 pt-8">
-                  <div className="border-s-2 border-[#C8A45D] ps-4">
-                    <div className="font-display text-3xl sm:text-4xl font-extrabold text-[#0D1321]">
-                      {content.s02.experienceBadgeValue}
-                    </div>
-                    <p className="mt-1 text-sm text-[#526077]">
-                      {content.s02.experienceBadgeLabel}
-                    </p>
-                  </div>
-                  <div className="border-s-2 border-[#0D1321]/20 ps-4 flex flex-col justify-center">
-                    <div className="font-display text-2xl sm:text-3xl font-bold text-[#0D1321]">
-                      {content.s02.presenceLocations}
-                    </div>
-                    <p className="mt-1 text-sm text-[#526077]">
-                      ProMedia
-                    </p>
-                  </div>
-                </div>
               </div>
 
-              {/* Editorial Photography Pair (Paris presence) */}
-              <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-                <div className="overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321] aspect-[3/4]">
-                  <img
-                    src="/assets/media/elhagan-paris.jpg"
-                    alt={isAr ? 'محمد الهجان في باريس' : 'Mohamed El Hagan in Paris'}
-                    loading="eager"
-                    className="h-full w-full object-cover object-top"
-                  />
+              {/* Executive Company Highlights Panel */}
+              <div className="lg:col-span-4 flex flex-col gap-4">
+                <div className="rounded-[20px] bg-[#070B14] text-white p-7 sm:p-8 border border-[#070B14]">
+                  <span className="font-mono text-xs font-semibold tracking-[0.2em] text-[#DFC286] uppercase">
+                    PROMEDIA
+                  </span>
+                  <div className="mt-4 font-display text-5xl sm:text-6xl font-extrabold text-[#DFC286]">
+                    {content.s02.experienceBadgeValue}
+                  </div>
+                  <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-300">
+                    {content.s02.experienceBadgeLabel}
+                  </p>
                 </div>
-                <div className="overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321] aspect-[3/4] sm:mt-10">
-                  <img
-                    src="/assets/media/elzozaat-paris.jpg"
-                    alt={isAr ? 'الزوزات في باريس' : 'El Zozaat in Paris'}
-                    loading="eager"
-                    className="h-full w-full object-cover object-top"
-                  />
+
+                <div className="rounded-2xl bg-white p-6 sm:p-7 border border-[#0D1321]/10">
+                  <span className="text-xs font-semibold tracking-[0.18em] text-[#9A7A3A] uppercase">
+                    {isAr ? 'التواجد الإقليمي والدولي' : 'Regional & International Presence'}
+                  </span>
+                  <div className="mt-2 font-display text-2xl sm:text-3xl font-extrabold text-[#0D1321]">
+                    {content.s02.presenceLocations}
+                  </div>
                 </div>
               </div>
             </div>

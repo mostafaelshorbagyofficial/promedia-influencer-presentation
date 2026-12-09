@@ -315,44 +315,85 @@ export function CapabilitiesAndClosingSections({
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
                 {[
                   {
-                    src: '/assets/gallery/gallery-platform.jpg',
-                    caption: content.s21.mediaCaptions[0],
+                    src: '/assets/media/group-platform.jpg',
+                    caption: isAr ? 'كواليس التصوير في المحطات الأوروبية' : 'Behind the Scenes — European Rail Shoot',
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/gallery/gallery-snow-duo.jpg',
-                    caption: content.s21.mediaCaptions[1],
+                    src: '/assets/media/group-snow-duo.jpg',
+                    caption: isAr ? 'لقطات ميدانية من الرحلات الشتوية' : 'On-Location Winter Travel Shoot',
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/gallery/gallery-road.jpg',
-                    caption: content.s21.mediaCaptions[2],
+                    src: '/assets/media/group-train-station.jpg',
+                    caption: isAr ? 'محمد الهجان والزوزات في جولة التصوير' : 'Mohamed El Hagan & El Zozaat on Tour',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/media/elzozaat-airport.jpg',
+                    caption: isAr ? 'انطلاق الرحلات والتغطيات الدولية' : 'International Travel Production Launch',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/media/group-cablecar.jpg',
+                    caption: isAr ? 'تجارب السفر والمغامرات الجبلية' : 'Alpine Cable Car Production Experience',
                     letterboxed: true,
                   },
                   {
-                    src: '/assets/gallery/gallery-airport-selfie.jpg',
-                    caption: content.s21.mediaCaptions[3],
+                    src: '/assets/media/group-flight.jpg',
+                    caption: isAr ? 'توثيق الرحلات الجوية والتجارب' : 'In-Flight Travel Storytelling',
                     letterboxed: true,
                   },
-                ].map((media, idx) => (
+                  {
+                    src: '/assets/media/group-mountain.jpg',
+                    caption: isAr ? 'تصوير ميداني في الوجهات الشتوية' : 'Winter Destination Production',
+                    letterboxed: true,
+                  },
+                  {
+                    src: '/assets/media/elhagan-snowmobile.jpg',
+                    caption: isAr ? 'محمد الهجان في مغامرة شتوية' : 'Mohamed El Hagan — Winter Adventure',
+                    letterboxed: true,
+                  },
+                  {
+                    src: '/assets/media/group-road.jpg',
+                    caption: isAr ? 'تصوير مشترك لفريق ProMedia' : 'Joint ProMedia Field Production',
+                    letterboxed: true,
+                  },
+                  {
+                    src: '/assets/media/group-airport-selfie.jpg',
+                    caption: isAr ? 'الزوزات ومحمد الهجان في المطار' : 'El Zozaat & Mohamed El Hagan at the Terminal',
+                    letterboxed: true,
+                  },
+                  {
+                    src: '/assets/media/elzozaat-portrait.jpg',
+                    caption: isAr ? 'الزوزات — شبكة صناع محتوى ProMedia' : 'El Zozaat — ProMedia Creator Network',
+                    letterboxed: false,
+                  },
+                  {
+                    src: '/assets/creators/mohamed-el-hagan.jpg',
+                    caption: isAr ? 'محمد الهجان — ProMedia' : 'Mohamed El Hagan — ProMedia',
+                    letterboxed: false,
+                  },
+                ].map((media) => (
                   <figure
-                    key={idx}
+                    key={media.src}
                     className="overflow-hidden rounded-2xl border border-[#0D1321]/10 bg-[#0D1321]"
                   >
-                    <div className="aspect-[3/4] overflow-hidden">
+                    <div className="aspect-[4/5] overflow-hidden">
                       <img
                         src={media.src}
                         alt={media.caption}
                         loading="lazy"
-                        className={`h-full w-full ${
+                        decoding="async"
+                        className={`h-full w-full transition-transform duration-500 hover:scale-[1.03] ${
                           media.letterboxed ? 'crop-letterbox' : 'object-cover object-top'
                         }`}
                       />
                     </div>
-                    <figcaption className="bg-[#0D1321] px-4 py-3 text-xs text-slate-300">
+                    <figcaption className="bg-[#0D1321] px-3.5 py-2.5 text-[11px] sm:text-xs text-slate-300 leading-snug">
                       {media.caption}
                     </figcaption>
                   </figure>

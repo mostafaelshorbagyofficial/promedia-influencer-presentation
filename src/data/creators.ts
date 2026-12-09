@@ -273,6 +273,8 @@ export const CREATORS: Record<string, CreatorProfile> = {
     nameEn: 'Kahraba',
     initialsAr: 'كه',
     initialsEn: 'KB',
+    photo: '/assets/creators/kahraba.jpg',
+    photoPosition: 'center 20%',
     socialUrl: 'https://www.tiktok.com/@kahraba931',
     socialPlatform: 'TikTok',
     specialtyAr: 'الترفيه والكوميديا',
