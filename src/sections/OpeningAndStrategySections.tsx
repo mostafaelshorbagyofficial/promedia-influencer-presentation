@@ -79,7 +79,7 @@ export function OpeningAndStrategySections({
             <button
               type="button"
               onClick={onStartPresentation}
-              className="group inline-flex min-h-[48px] items-center gap-3 border border-[#C8A45D] bg-[#C8A45D] px-8 py-3.5 text-sm sm:text-base font-bold text-[#070B14] transition-all hover:bg-[#DFC286] active:scale-[0.98]"
+              className="group inline-flex min-h-[48px] items-center gap-3 rounded-[10px] border border-[#C8A45D] bg-[#C8A45D] px-8 py-3.5 text-sm sm:text-base font-bold text-[#070B14] transition-all hover:bg-[#DFC286] active:scale-[0.98]"
             >
               <span>{content.meta.startPresentation}</span>
               <ArrowDown className="h-4 w-4 transition-transform group-hover:translate-y-0.5" />
@@ -149,7 +149,7 @@ export function OpeningAndStrategySections({
 
               {/* Editorial Photography Pair (Paris presence) */}
               <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-                <div className="overflow-hidden border border-[#0D1321]/10 bg-[#0D1321] aspect-[3/4]">
+                <div className="overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321] aspect-[3/4]">
                   <img
                     src="/assets/media/elhagan-paris.jpg"
                     alt={isAr ? 'محمد الهجان في باريس' : 'Mohamed El Hagan in Paris'}
@@ -157,7 +157,7 @@ export function OpeningAndStrategySections({
                     className="h-full w-full object-cover object-top"
                   />
                 </div>
-                <div className="overflow-hidden border border-[#0D1321]/10 bg-[#0D1321] aspect-[3/4] sm:mt-10">
+                <div className="overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321] aspect-[3/4] sm:mt-10">
                   <img
                     src="/assets/media/elzozaat-paris.jpg"
                     alt={isAr ? 'الزوزات في باريس' : 'El Zozaat in Paris'}
@@ -175,7 +175,7 @@ export function OpeningAndStrategySections({
               <h3 className="font-display text-xl sm:text-2xl font-bold text-[#0D1321] mb-6">
                 {content.s02.servicesTitle}
               </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[#0D1321]/10 border border-[#0D1321]/10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px overflow-hidden rounded-2xl bg-[#0D1321]/10 border border-[#0D1321]/10">
                 {content.s02.services.map((service, idx) => (
                   <div
                     key={idx}
@@ -230,7 +230,7 @@ export function OpeningAndStrategySections({
                 {content.s03.outcomes.map((item, idx) => (
                   <div
                     key={idx}
-                    className="border border-white/10 bg-[#0E1526] p-6 sm:p-7 transition-colors hover:border-[#C8A45D]/50"
+                    className="rounded-2xl border border-white/10 bg-[#0E1526] p-6 sm:p-7 transition-colors hover:border-[#C8A45D]/50"
                   >
                     <div className="flex items-center justify-between mb-4">
                       <span className="font-mono text-xs font-bold text-[#DFC286]">
@@ -247,7 +247,7 @@ export function OpeningAndStrategySections({
             </div>
 
             {/* Editorial Pull Quote */}
-            <blockquote className="mt-14 sm:mt-16 border-s-2 border-[#C8A45D] bg-white/[0.025] px-6 py-7 sm:px-10 sm:py-9">
+            <blockquote className="mt-14 sm:mt-16 rounded-2xl border border-white/10 border-s-2 border-s-[#C8A45D] bg-white/[0.025] px-6 py-7 sm:px-10 sm:py-9">
               <p
                 className={`text-xl sm:text-2xl lg:text-3xl font-semibold text-[#F7F5F0] ${
                   isAr ? 'font-display leading-relaxed' : 'font-serif-editorial italic'
@@ -300,7 +300,7 @@ export function OpeningAndStrategySections({
                 <p className="text-xs font-semibold tracking-[0.18em] text-[#9A7A3A] uppercase mb-5">
                   {content.s04.challengesTitle}
                 </p>
-                <div className="divide-y divide-[#0D1321]/12 border-y border-[#0D1321]/15 bg-white">
+                <div className="divide-y divide-[#0D1321]/10 overflow-hidden rounded-2xl border border-[#0D1321]/12 bg-white">
                   {content.s04.challenges.map((challenge, idx) => (
                     <div
                       key={idx}
@@ -358,7 +358,7 @@ export function OpeningAndStrategySections({
                 {content.s05.offerings.map((item, idx) => (
                   <div
                     key={idx}
-                    className="flex flex-col justify-between border border-white/10 bg-[#10182C] p-6 transition-colors hover:border-[#C8A45D]/60"
+                    className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#10182C] p-6 transition-colors hover:border-[#C8A45D]/60"
                   >
                     <div className="flex items-center justify-between mb-6">
                       <span className="font-mono text-xs font-bold text-[#DFC286]">
@@ -374,7 +374,7 @@ export function OpeningAndStrategySections({
               </div>
             </div>
 
-            <div className="mt-12 border border-[#C8A45D]/35 bg-[#C8A45D]/10 px-6 py-6 sm:px-10 sm:py-8 text-center">
+            <div className="mt-12 rounded-2xl border border-[#C8A45D]/35 bg-[#C8A45D]/10 px-6 py-6 sm:px-10 sm:py-8 text-center">
               <p className="font-display text-lg sm:text-2xl font-bold text-[#F7F5F0]">
                 {content.s05.closingQuote}
               </p>
@@ -424,8 +424,8 @@ export function OpeningAndStrategySections({
                     key={idx}
                     className={`flex flex-col justify-between p-7 sm:p-8 border transition-colors ${
                       isHeroCard
-                        ? 'md:col-span-2 lg:col-span-2 bg-[#070B14] text-white border-[#070B14]'
-                        : 'bg-white text-[#0D1321] border-[#0D1321]/10 hover:border-[#C8A45D]/70'
+                        ? 'md:col-span-2 lg:col-span-2 rounded-[20px] bg-[#070B14] text-white border-[#070B14]'
+                        : 'rounded-2xl bg-white text-[#0D1321] border-[#0D1321]/10 hover:border-[#C8A45D]/70'
                     }`}
                   >
                     <div className="flex items-center justify-between mb-6">

@@ -28,7 +28,7 @@ export function CreatorCard({
 
   return (
     <article
-      className={`group relative flex flex-col overflow-hidden border transition-colors duration-300 ${
+      className={`group relative flex flex-col overflow-hidden rounded-[14px] border transition-colors duration-300 ${
         isDark
           ? 'border-white/10 bg-[#0F172A] hover:border-[#C8A45D]/55'
           : 'border-[#0D1321]/10 bg-white hover:border-[#C8A45D]/70 shadow-[0_8px_30px_rgba(7,11,20,0.04)]'
@@ -69,7 +69,7 @@ export function CreatorCard({
             <span className="pointer-events-none absolute top-3 start-3 h-3 w-3 border-t border-s border-[#C8A45D]/50" />
             <span className="pointer-events-none absolute bottom-3 end-3 h-3 w-3 border-b border-e border-[#C8A45D]/50" />
 
-            <div className="relative z-10 flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-[2px] border border-[#C8A45D]/40 bg-[#C8A45D]/10 text-xl sm:text-2xl font-bold text-[#DFC286] tracking-wide">
+            <div className="relative z-10 flex h-16 w-16 sm:h-20 sm:w-20 items-center justify-center rounded-2xl border border-[#C8A45D]/40 bg-[#C8A45D]/10 text-xl sm:text-2xl font-bold text-[#DFC286] tracking-wide">
               {initials}
             </div>
             <span className="relative z-10 mt-3 text-[10px] font-semibold tracking-[0.24em] text-slate-400/80 uppercase">
@@ -85,7 +85,7 @@ export function CreatorCard({
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`${name} — ${verifiedLabel} (${creator.socialPlatform})`}
-            className="absolute top-2.5 end-2.5 z-20 inline-flex items-center gap-1 border border-white/25 bg-[#070B14]/80 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm transition-colors hover:border-[#C8A45D] hover:text-[#DFC286]"
+            className="absolute top-2.5 end-2.5 z-20 inline-flex items-center gap-1 rounded-lg border border-white/25 bg-[#070B14]/80 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm transition-colors hover:border-[#C8A45D] hover:text-[#DFC286]"
           >
             <span>{creator.socialPlatform}</span>
             <ArrowUpRight className="h-3 w-3 shrink-0" />

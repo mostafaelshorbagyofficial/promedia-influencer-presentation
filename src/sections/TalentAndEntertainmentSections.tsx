@@ -185,7 +185,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
 
               {/* Verified Photography Diptych */}
               <div className="lg:col-span-6 grid grid-cols-2 gap-4">
-                <div className="aspect-[4/5] overflow-hidden border border-[#0D1321]/10 bg-[#0D1321]">
+                <div className="aspect-[4/5] overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321]">
                   <img
                     src="/assets/media/elzozaat-portrait.jpg"
                     alt={isAr ? 'الزوزات' : 'El Zozaat'}
@@ -193,7 +193,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
                     className="h-full w-full object-cover object-top"
                   />
                 </div>
-                <div className="aspect-[4/5] overflow-hidden border border-[#0D1321]/10 bg-[#0D1321] sm:mt-8">
+                <div className="aspect-[4/5] overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321] sm:mt-8">
                   <img
                     src="/assets/media/group-train-station.jpg"
                     alt={isAr ? 'الزوزات ومحمد الهجان' : 'El Zozaat and Mohamed El Hagan'}
@@ -257,7 +257,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
 
             {/* Authentic Travel Photography Mosaic */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-12">
-              <div className="aspect-[4/5] overflow-hidden border border-white/10 bg-[#0F172A]">
+              <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">
                 <img
                   src="/assets/media/elzozaat-paris.jpg"
                   alt={isAr ? 'الزوزات أمام برج إيفل' : 'El Zozaat at the Eiffel Tower'}
@@ -265,7 +265,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
                   className="h-full w-full object-cover object-top"
                 />
               </div>
-              <div className="aspect-[4/5] overflow-hidden border border-white/10 bg-[#0F172A]">
+              <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">
                 <img
                   src="/assets/media/elzozaat-airport.jpg"
                   alt={isAr ? 'انطلاق الرحلات السياحية من المطار' : 'Travel launch at the airport'}
@@ -273,7 +273,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
                   className="h-full w-full object-cover object-center"
                 />
               </div>
-              <div className="aspect-[4/5] overflow-hidden border border-white/10 bg-[#0F172A]">
+              <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">
                 <img
                   src="/assets/media/group-cablecar.jpg"
                   alt={isAr ? 'تجارب السفر الجبلية' : 'Mountain cable car travel experience'}
@@ -281,7 +281,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
                   className="h-full w-full crop-letterbox"
                 />
               </div>
-              <div className="aspect-[4/5] overflow-hidden border border-white/10 bg-[#0F172A]">
+              <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">
                 <img
                   src="/assets/media/elhagan-snowmobile.jpg"
                   alt={isAr ? 'مغامرات السفر الشتوية' : 'Winter snowmobile travel adventure'}
@@ -292,7 +292,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
             </div>
 
             {/* Travel Opportunities Strip */}
-            <div className="border border-white/10 bg-[#0E1526] p-6 sm:p-8 mb-12">
+            <div className="rounded-2xl border border-white/10 bg-[#0E1526] p-6 sm:p-8 mb-12">
               <p className="text-xs font-bold tracking-widest text-[#DFC286] uppercase mb-5">
                 {content.meta.campaignOpportunitiesLabel}
               </p>
@@ -355,7 +355,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
                   {content.s10.description}
                 </p>
 
-                <div className="mt-8 border border-[#0D1321]/10 bg-white p-6">
+                <div className="mt-8 rounded-2xl border border-[#0D1321]/10 bg-white p-6">
                   <p className="text-xs font-bold tracking-widest text-[#9A7A3A] uppercase mb-4">
                     {content.meta.campaignOpportunitiesLabel}
                   </p>
@@ -443,7 +443,7 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
               {content.s11.opportunities.map((opp, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center gap-4 border border-white/10 bg-white/[0.03] px-5 py-4"
+                  className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.03] px-5 py-4"
                 >
                   <span className="font-mono text-xs font-bold text-[#DFC286]">
                     {String(idx + 1).padStart(2, '0')}

@@ -91,11 +91,11 @@ export function CapabilitiesAndClosingSections({
               {content.s17.platforms.map((platform, idx) => (
                 <div
                   key={platform.name}
-                  className="flex flex-col justify-between border border-[#0D1321]/10 bg-white p-6 sm:p-7 transition-all hover:border-[#C8A45D]"
+                  className="flex flex-col justify-between rounded-2xl border border-[#0D1321]/10 bg-white p-6 sm:p-7 transition-all hover:border-[#C8A45D]"
                 >
                   <div>
                     <div className="flex items-center justify-between mb-8">
-                      <div className="flex h-12 w-12 items-center justify-center bg-[#070B14] text-[#DFC286]">
+                      <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#070B14] text-[#DFC286]">
                         <PlatformIcon name={platform.name} />
                       </div>
                       <span className="font-mono text-xs font-bold text-[#9A7A3A]">
@@ -147,7 +147,7 @@ export function CapabilitiesAndClosingSections({
               {content.s18.formats.map((format, idx) => (
                 <div
                   key={idx}
-                  className="flex flex-col justify-between border border-white/10 bg-[#0E1526] p-6 sm:p-7 transition-colors hover:border-[#C8A45D]/60"
+                  className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#0E1526] p-6 sm:p-7 transition-colors hover:border-[#C8A45D]/60"
                 >
                   <span className="font-mono text-xs font-bold text-[#DFC286] mb-6 block">
                     {String(idx + 1).padStart(2, '0')}
@@ -190,7 +190,7 @@ export function CapabilitiesAndClosingSections({
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-px bg-[#0D1321]/10 border border-[#0D1321]/10">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-px overflow-hidden rounded-2xl bg-[#0D1321]/10 border border-[#0D1321]/10">
               {content.s19.industries.map((industry, idx) => (
                 <div
                   key={idx}
@@ -206,7 +206,7 @@ export function CapabilitiesAndClosingSections({
               ))}
             </div>
 
-            <div className="mt-8 border-s-2 border-[#C8A45D] bg-white px-6 py-5 sm:px-8">
+            <div className="mt-8 rounded-2xl border border-[#0D1321]/10 border-s-2 border-s-[#C8A45D] bg-white px-6 py-5 sm:px-8">
               <p className="text-base sm:text-lg font-medium text-[#1E293B]">
                 {content.s19.closingNote}
               </p>
@@ -249,7 +249,7 @@ export function CapabilitiesAndClosingSections({
               {content.s20.factors.map((factor, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center gap-4 border border-white/10 bg-[#10182C] px-6 py-5"
+                  className="flex items-center gap-4 rounded-2xl border border-white/10 bg-[#10182C] px-6 py-5"
                 >
                   <span className="font-mono text-sm font-bold text-[#DFC286] tabular-nums">
                     {String(idx + 1).padStart(2, '0')}
@@ -302,9 +302,9 @@ export function CapabilitiesAndClosingSections({
             </div>
 
             {/* Verified Production Showcase (Authentic Local Assets) */}
-            <div className="border border-[#0D1321]/10 bg-white p-6 sm:p-8 lg:p-10 mb-10">
+            <div className="rounded-[20px] border border-[#0D1321]/10 bg-white p-6 sm:p-8 lg:p-10 mb-10">
               <div className="mb-8 max-w-2xl">
-                <span className="inline-block border border-[#C8A45D]/50 bg-[#C8A45D]/10 px-3 py-1 text-xs font-bold text-[#9A7A3A] mb-3">
+                <span className="inline-block rounded-lg border border-[#C8A45D]/50 bg-[#C8A45D]/10 px-3 py-1 text-xs font-bold text-[#9A7A3A] mb-3">
                   {content.meta.featuredProductionBadge}
                 </span>
                 <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#0D1321]">
@@ -340,7 +340,7 @@ export function CapabilitiesAndClosingSections({
                 ].map((media, idx) => (
                   <figure
                     key={idx}
-                    className="overflow-hidden border border-[#0D1321]/10 bg-[#0D1321]"
+                    className="overflow-hidden rounded-2xl border border-[#0D1321]/10 bg-[#0D1321]"
                   >
                     <div className="aspect-[3/4] overflow-hidden">
                       <img
@@ -361,7 +361,7 @@ export function CapabilitiesAndClosingSections({
             </div>
 
             {/* Replaceable Verified Partner Logos Slot (Zero fabricated logos) */}
-            <div className="border border-dashed border-[#0D1321]/25 bg-white/70 p-8 sm:p-10 text-center">
+            <div className="rounded-2xl border border-dashed border-[#0D1321]/25 bg-white/70 p-8 sm:p-10 text-center">
               <h3 className="font-display text-lg sm:text-xl font-bold text-[#0D1321]">
                 {content.meta.partnerSlotTitle}
               </h3>
@@ -407,10 +407,10 @@ export function CapabilitiesAndClosingSections({
                   key={step.number}
                   className="relative flex items-start gap-6 sm:gap-8"
                 >
-                  <div className="relative z-10 flex h-12 w-12 sm:h-16 sm:w-16 shrink-0 items-center justify-center border border-[#C8A45D] bg-[#070B14] font-mono text-sm sm:text-base font-bold text-[#DFC286] tabular-nums">
+                  <div className="relative z-10 flex h-12 w-12 sm:h-16 sm:w-16 shrink-0 items-center justify-center rounded-2xl border border-[#C8A45D] bg-[#070B14] font-mono text-sm sm:text-base font-bold text-[#DFC286] tabular-nums">
                     {step.number}
                   </div>
-                  <div className="flex-1 border border-white/10 bg-[#0E1526] p-5 sm:p-7 transition-colors hover:border-[#C8A45D]/50">
+                  <div className="flex-1 rounded-2xl border border-white/10 bg-[#0E1526] p-5 sm:p-7 transition-colors hover:border-[#C8A45D]/50">
                     <h3 className="font-display text-lg sm:text-xl font-bold text-white">
                       {step.title}
                     </h3>
@@ -479,7 +479,7 @@ export function CapabilitiesAndClosingSections({
             <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
               <a
                 href="mailto:contact@pro-media.net"
-                className="group flex flex-col items-center justify-center border border-white/15 bg-white/[0.03] px-6 py-6 transition-all hover:border-[#C8A45D] hover:bg-[#C8A45D]/10"
+                className="group flex flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.03] px-6 py-6 transition-all hover:border-[#C8A45D] hover:bg-[#C8A45D]/10"
               >
                 <Mail className="h-5 w-5 text-[#DFC286] mb-3" />
                 <span className="text-xs tracking-widest text-slate-400 uppercase">
@@ -492,7 +492,7 @@ export function CapabilitiesAndClosingSections({
 
               <a
                 href="tel:+201061119700"
-                className="group flex flex-col items-center justify-center border border-white/15 bg-white/[0.03] px-6 py-6 transition-all hover:border-[#C8A45D] hover:bg-[#C8A45D]/10"
+                className="group flex flex-col items-center justify-center rounded-2xl border border-white/15 bg-white/[0.03] px-6 py-6 transition-all hover:border-[#C8A45D] hover:bg-[#C8A45D]/10"
               >
                 <Phone className="h-5 w-5 text-[#DFC286] mb-3" />
                 <span className="text-xs tracking-widest text-slate-400 uppercase">
@@ -510,7 +510,7 @@ export function CapabilitiesAndClosingSections({
               <button
                 type="button"
                 onClick={onBackToTop}
-                className="inline-flex items-center gap-2 border border-white/15 px-4 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-[#C8A45D] hover:text-[#DFC286]"
+                className="inline-flex items-center gap-2 rounded-[10px] border border-white/15 px-4 py-2 text-xs font-semibold text-slate-200 transition-colors hover:border-[#C8A45D] hover:text-[#DFC286]"
               >
                 <ArrowUp className="h-3.5 w-3.5" />
                 <span>{content.meta.backToTop}</span>

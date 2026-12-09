@@ -67,7 +67,7 @@ export function SpecializedVerticalsSections({ lang, content }: Props) {
 
               {/* Dual Matrix: Content Directions + Campaign Opportunities */}
               <div className="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
-                <div className="border border-[#0D1321]/10 bg-white p-6 sm:p-7">
+                <div className="rounded-2xl border border-[#0D1321]/10 bg-white p-6 sm:p-7">
                   <p className="text-xs font-bold tracking-widest text-[#9A7A3A] uppercase mb-5">
                     {content.meta.contentDirectionsLabel}
                   </p>
@@ -86,7 +86,7 @@ export function SpecializedVerticalsSections({ lang, content }: Props) {
                   </ul>
                 </div>
 
-                <div className="border border-[#0D1321]/10 bg-[#070B14] text-white p-6 sm:p-7">
+                <div className="rounded-2xl border border-[#0D1321]/10 bg-[#070B14] text-white p-6 sm:p-7">
                   <p className="text-xs font-bold tracking-widest text-[#DFC286] uppercase mb-5">
                     {content.meta.campaignOpportunitiesLabel}
                   </p>
@@ -138,7 +138,7 @@ export function SpecializedVerticalsSections({ lang, content }: Props) {
                   {content.s13.opportunities.map((opp, idx) => (
                     <div
                       key={idx}
-                      className="border border-white/10 bg-[#10182C] px-4 py-3.5 text-sm text-slate-200 flex items-start gap-2.5"
+                      className="rounded-2xl border border-white/10 bg-[#10182C] px-4 py-3.5 text-sm text-slate-200 flex items-start gap-2.5"
                     >
                       <span className="font-mono text-xs font-bold text-[#DFC286] pt-0.5">
                         {String(idx + 1).padStart(2, '0')}
@@ -208,7 +208,7 @@ export function SpecializedVerticalsSections({ lang, content }: Props) {
                     {content.s14.opportunities.map((opp, idx) => (
                       <div
                         key={idx}
-                        className="flex items-start gap-3 border border-[#0D1321]/10 bg-white p-4"
+                        className="flex items-start gap-3 rounded-2xl border border-[#0D1321]/10 bg-white p-4"
                       >
                         <span className="font-mono text-xs font-bold text-[#9A7A3A] pt-0.5">
                           {String(idx + 1).padStart(2, '0')}
@@ -256,7 +256,7 @@ export function SpecializedVerticalsSections({ lang, content }: Props) {
                   {content.s15.opportunities.map((opp, idx) => (
                     <div
                       key={idx}
-                      className="flex items-start gap-3 border border-slate-200 bg-[#F8FAFC] p-4"
+                      className="flex items-start gap-3 rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4"
                     >
                       <Check className="h-4 w-4 text-[#0F766E] shrink-0 mt-1" />
                       <span className="text-sm sm:text-base text-[#1E293B]">{opp}</span>
@@ -318,7 +318,7 @@ export function SpecializedVerticalsSections({ lang, content }: Props) {
                     {content.s16.opportunities.map((opp, idx) => (
                       <div
                         key={idx}
-                        className="flex items-center gap-3 border border-white/10 bg-[#0E1526] px-4 py-3.5"
+                        className="flex items-center gap-3 rounded-2xl border border-white/10 bg-[#0E1526] px-4 py-3.5"
                       >
                         <span className="font-mono text-xs font-bold text-[#DFC286]">
                           {String(idx + 1).padStart(2, '0')}

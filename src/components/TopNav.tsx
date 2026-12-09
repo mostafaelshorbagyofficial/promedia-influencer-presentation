@@ -54,7 +54,7 @@ export function TopNav({
           <button
             type="button"
             onClick={() => setDrawerOpen(true)}
-            className="flex min-w-0 max-w-[110px] sm:max-w-[260px] items-center gap-1.5 sm:gap-2 border border-white/10 bg-white/[0.04] px-2.5 sm:px-3.5 py-1.5 text-xs transition-colors hover:border-[#C8A45D]/50 hover:bg-white/[0.07]"
+            className="flex min-w-0 max-w-[110px] sm:max-w-[260px] items-center gap-1.5 sm:gap-2 rounded-[10px] border border-white/10 bg-white/[0.04] px-2.5 sm:px-3.5 py-1.5 text-xs transition-colors hover:border-[#C8A45D]/50 hover:bg-white/[0.07]"
             aria-label={content.meta.sectionsIndexLabel}
           >
             <List className="h-3.5 w-3.5 shrink-0 text-[#DFC286]" />
@@ -70,7 +70,7 @@ export function TopNav({
           <div className="flex shrink-0 items-center gap-2 sm:gap-3">
             {/* Persistent Live Timer */}
             <div
-              className="inline-flex items-center gap-1.5 border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-[11px] sm:text-xs font-mono text-slate-200 tabular-nums"
+              className="inline-flex items-center gap-1.5 rounded-[10px] border border-white/10 bg-white/[0.03] px-2.5 py-1.5 text-[11px] sm:text-xs font-mono text-slate-200 tabular-nums"
               title={content.meta.timerLabel}
               aria-label={`${content.meta.timerLabel}: ${elapsedTime}`}
             >
@@ -83,7 +83,7 @@ export function TopNav({
             <button
               type="button"
               onClick={onToggleLanguage}
-              className="inline-flex min-h-[34px] items-center gap-1.5 border border-[#C8A45D]/55 bg-[#C8A45D]/15 px-3 py-1.5 text-xs font-bold text-[#F7F5F0] transition-colors hover:bg-[#C8A45D] hover:text-[#070B14] active:scale-[0.98]"
+              className="inline-flex min-h-[34px] items-center gap-1.5 rounded-[10px] border border-[#C8A45D]/55 bg-[#C8A45D]/15 px-3 py-1.5 text-xs font-bold text-[#F7F5F0] transition-colors hover:bg-[#C8A45D] hover:text-[#070B14] active:scale-[0.98]"
               aria-label={
                 lang === 'ar' ? 'Switch language to English' : 'التبديل إلى اللغة العربية'
               }
@@ -128,7 +128,7 @@ export function TopNav({
               <button
                 type="button"
                 onClick={() => setDrawerOpen(false)}
-                className="flex h-10 w-10 items-center justify-center border border-white/15 text-slate-300 transition-colors hover:border-[#C8A45D] hover:text-white"
+                className="flex h-10 w-10 items-center justify-center rounded-[10px] border border-white/15 text-slate-300 transition-colors hover:border-[#C8A45D] hover:text-white"
                 aria-label={content.meta.closeIndexLabel}
               >
                 <X className="h-5 w-5" />
@@ -144,7 +144,7 @@ export function TopNav({
                       <button
                         type="button"
                         onClick={() => handleSelectSection(sec.id)}
-                        className={`flex w-full items-center gap-3.5 px-3.5 py-3 text-start transition-colors ${
+                        className={`flex w-full items-center gap-3.5 rounded-[10px] px-3.5 py-3 text-start transition-colors ${
                           isActive
                             ? 'border-s-2 border-[#C8A45D] bg-[#C8A45D]/12 text-white'
                             : 'text-slate-300 hover:bg-white/[0.04] hover:text-white'
