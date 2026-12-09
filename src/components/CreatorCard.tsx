@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import type { CreatorProfile } from '../data/creators';
+import type { CreatorProfile, SocialLinkItem } from '../data/creators';
 import type { Language } from '../data/content';
 
 interface CreatorCardProps {
@@ -9,6 +9,44 @@ interface CreatorCardProps {
   verifiedLabel: string;
   theme?: 'dark' | 'light';
   compact?: boolean;
+}
+
+function SocialGlyph({ platform }: { platform: SocialLinkItem['platform'] }) {
+  if (platform === 'Facebook') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        className="h-3.5 w-3.5 shrink-0"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        aria-hidden="true"
+      >
+        <path
+          d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+  if (platform === 'Instagram') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        className="h-3.5 w-3.5 shrink-0"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        aria-hidden="true"
+      >
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+      </svg>
+    );
+  }
+  return null;
 }
 
 export function CreatorCard({
@@ -25,6 +63,13 @@ export function CreatorCard({
 
   const isDark = theme === 'dark';
   const showPhoto = Boolean(creator.photo) && !imgError;
+
+  const links: SocialLinkItem[] =
+    creator.socialLinks && creator.socialLinks.length > 0
+      ? creator.socialLinks
+      : creator.socialUrl && creator.socialPlatform
+        ? [{ platform: creator.socialPlatform, url: creator.socialUrl }]
+        : [];
 
   return (
     <article
@@ -78,18 +123,24 @@ export function CreatorCard({
           </div>
         )}
 
-        {/* Verified Social Badge */}
-        {creator.socialUrl && creator.socialPlatform && (
-          <a
-            href={creator.socialUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`${name} — ${verifiedLabel} (${creator.socialPlatform})`}
-            className="absolute top-2.5 end-2.5 z-20 inline-flex items-center gap-1 rounded-lg border border-white/25 bg-[#070B14]/80 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm transition-colors hover:border-[#C8A45D] hover:text-[#DFC286]"
-          >
-            <span>{creator.socialPlatform}</span>
-            <ArrowUpRight className="h-3 w-3 shrink-0" />
-          </a>
+        {/* Verified Social Badge(s) */}
+        {links.length > 0 && (
+          <div className="absolute top-2.5 end-2.5 z-20 flex flex-wrap justify-end gap-1.5">
+            {links.map((item) => (
+              <a
+                key={item.platform}
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name} — ${verifiedLabel} (${item.platform})`}
+                className="inline-flex items-center gap-1 rounded-lg border border-white/25 bg-[#070B14]/80 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm transition-colors hover:border-[#C8A45D] hover:text-[#DFC286]"
+              >
+                <SocialGlyph platform={item.platform} />
+                <span>{item.platform}</span>
+                <ArrowUpRight className="h-3 w-3 shrink-0" />
+              </a>
+            ))}
+          </div>
         )}
       </div>
 
@@ -112,9 +163,9 @@ export function CreatorCard({
           </p>
         </div>
 
-        {creator.socialUrl && (
+        {links.length === 1 && (
           <a
-            href={creator.socialUrl}
+            href={links[0].url}
             target="_blank"
             rel="noopener noreferrer"
             className={`mt-3.5 inline-flex items-center gap-1.5 text-xs font-semibold transition-colors ${
@@ -126,6 +177,29 @@ export function CreatorCard({
             <span>{verifiedLabel}</span>
             <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
           </a>
+        )}
+
+        {links.length > 1 && (
+          <div className="mt-3.5 flex flex-wrap items-center gap-3">
+            {links.map((item) => (
+              <a
+                key={item.platform}
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${name} — ${item.platform}`}
+                className={`inline-flex items-center gap-1.5 text-xs font-semibold transition-colors ${
+                  isDark
+                    ? 'text-[#DFC286] hover:text-white'
+                    : 'text-[#9A7A3A] hover:text-[#0D1321]'
+                }`}
+              >
+                <SocialGlyph platform={item.platform} />
+                <span>{item.platform}</span>
+                <ArrowUpRight className="h-3 w-3 shrink-0" />
+              </a>
+            ))}
+          </div>
         )}
       </div>
     </article>

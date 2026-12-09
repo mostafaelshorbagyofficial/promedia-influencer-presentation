@@ -1,3 +1,8 @@
+export interface SocialLinkItem {
+  platform: 'Instagram' | 'YouTube' | 'TikTok' | 'Facebook';
+  url: string;
+}
+
 export interface CreatorProfile {
   id: string;
   nameAr: string;
@@ -12,6 +17,8 @@ export interface CreatorProfile {
   socialUrl?: string;
   /** Verified platform label */
   socialPlatform?: 'Instagram' | 'YouTube' | 'TikTok' | 'Facebook';
+  /** Multiple verified primary social accounts (when explicitly specified) */
+  socialLinks?: SocialLinkItem[];
   /** Editorial specialty label (strictly separated by language) */
   specialtyAr: string;
   specialtyEn: string;
@@ -39,8 +46,16 @@ export const CREATORS: Record<string, CreatorProfile> = {
     initialsEn: 'MH',
     photo: '/assets/creators/mohamed-el-hagan.jpg',
     photoPosition: 'center 25%',
-    socialUrl: 'https://www.youtube.com/@MohamedElhagan',
-    socialPlatform: 'YouTube',
+    socialLinks: [
+      {
+        platform: 'Facebook',
+        url: 'https://www.facebook.com/MohamedElhaganPromedia',
+      },
+      {
+        platform: 'Instagram',
+        url: 'https://www.instagram.com/m.ellhagan',
+      },
+    ],
     specialtyAr: 'الأعمال والقيادة والسفر والتأثير المجتمعي',
     specialtyEn: 'Business, Travel & Social Impact',
   },
@@ -309,6 +324,10 @@ export const CREATORS: Record<string, CreatorProfile> = {
     nameEn: 'Asmaa Raouf',
     initialsAr: 'أر',
     initialsEn: 'AR',
+    photo: '/assets/creators/asmaa-raouf.jpg',
+    photoPosition: 'center 20%',
+    socialUrl: 'https://www.youtube.com/@asmaraouf1700',
+    socialPlatform: 'YouTube',
     specialtyAr: 'السياحة والتراث والتجارب',
     specialtyEn: 'Tourism & Cultural Heritage',
   },
