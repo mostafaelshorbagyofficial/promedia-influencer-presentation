@@ -5,6 +5,7 @@ import {
   CREATORS,
   FEATURED_GALLERY_ONE,
   FEATURED_GALLERY_TWO,
+  prioritizeCreatorRoster,
 } from '../data/creators';
 import type { Language, PresentationContent } from '../data/content';
 
@@ -13,7 +14,7 @@ interface Props {
   content: PresentationContent;
 }
 
-const ENTERTAINMENT_IDS = [
+const ENTERTAINMENT_IDS = prioritizeCreatorRoster([
   'el-zozaat',
   'karim-shad-el-habl',
   'halim',
@@ -24,9 +25,9 @@ const ENTERTAINMENT_IDS = [
   'tamer-el-gayar',
   'amr-olo',
   'kabro-fawzy',
-];
+]);
 
-const TRAVEL_IDS = [
+const TRAVEL_IDS = prioritizeCreatorRoster([
   'el-zozaat',
   'karim-el-sayed',
   'ahmed-badawy',
@@ -38,9 +39,9 @@ const TRAVEL_IDS = [
   'marina',
   'nesma-khedr',
   'mohamed-el-hagan',
-];
+]);
 
-const FAMILY_IDS = [
+const FAMILY_IDS = prioritizeCreatorRoster([
   'el-zozaat',
   'mahmoud-helail',
   'ahlam-mohamed-osama',
@@ -48,15 +49,15 @@ const FAMILY_IDS = [
   'moniry',
   'nesma-khedr',
   'karim-el-shazly',
-];
+]);
 
-const FOOD_IDS = [
+const FOOD_IDS = prioritizeCreatorRoster([
   'amr-sherif',
   'moneesh',
   'tamer-el-gayar',
   'zizo',
   'mohamed-salah',
-];
+]);
 
 export function TalentAndEntertainmentSections({ lang, content }: Props) {
   const isAr = lang === 'ar';

@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 import { CreatorCard } from '../components/CreatorCard';
 import { Reveal } from '../components/Reveal';
-import { CREATORS } from '../data/creators';
+import { CREATORS, prioritizeCreatorRoster } from '../data/creators';
 import type { Language, PresentationContent } from '../data/content';
 
 interface Props {
@@ -16,9 +16,20 @@ interface Props {
   content: PresentationContent;
 }
 
-const BUSINESS_IDS = ['mohamed-el-hagan', 'ali-ghozlan', 'karim-el-shazly'];
-const EDUCATION_IDS = ['karim-el-shazly', 'mohamed-el-hagan', 'ali-ghozlan'];
-const MEDICAL_IDS = ['ali-ghozlan', 'ahmed-el-shafei'];
+const BUSINESS_IDS = prioritizeCreatorRoster([
+  'mohamed-el-hagan',
+  'ali-ghozlan',
+  'karim-el-shazly',
+]);
+const EDUCATION_IDS = prioritizeCreatorRoster([
+  'karim-el-shazly',
+  'mohamed-el-hagan',
+  'ali-ghozlan',
+]);
+const MEDICAL_IDS = prioritizeCreatorRoster([
+  'ali-ghozlan',
+  'ahmed-el-shafei',
+]);
 
 export function SpecializedVerticalsSections({ lang, content }: Props) {
   const isAr = lang === 'ar';

@@ -427,7 +427,22 @@ export const CREATORS: Record<string, CreatorProfile> = {
   },
 };
 
-export const FEATURED_GALLERY_ONE = [
+export const PRIMARY_CREATOR_ID = 'mohamed-el-hagan' as const;
+
+/**
+ * Consistent sorting rule across the entire presentation:
+ * Whenever Mohamed El Hagan appears in any creator roster, gallery, or category,
+ * he is always placed first (#1) while preserving the relative order of all other creators
+ * and preventing duplicates.
+ */
+export function prioritizeCreatorRoster<T extends string>(ids: readonly T[]): T[] {
+  const unique = Array.from(new Set(ids));
+  const idx = unique.indexOf(PRIMARY_CREATOR_ID as T);
+  if (idx <= 0) return unique;
+  return [unique[idx], ...unique.slice(0, idx), ...unique.slice(idx + 1)];
+}
+
+export const FEATURED_GALLERY_ONE = prioritizeCreatorRoster([
   'el-zozaat',
   'mohamed-el-hagan',
   'karim-el-sayed',
@@ -436,9 +451,9 @@ export const FEATURED_GALLERY_ONE = [
   'karim-el-shazly',
   'amr-sherif',
   'mohamed-salah',
-] as const;
+] as const);
 
-export const FEATURED_GALLERY_TWO = [
+export const FEATURED_GALLERY_TWO = prioritizeCreatorRoster([
   'heikal-twins',
   'bebeto',
   'marina',
@@ -447,4 +462,4 @@ export const FEATURED_GALLERY_TWO = [
   'ali-ghozlan',
   'ahlam-mohamed-osama',
   'amr-olo',
-] as const;
+] as const);
