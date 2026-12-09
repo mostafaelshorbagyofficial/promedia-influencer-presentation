@@ -17,7 +17,7 @@ interface Props {
 const ENTERTAINMENT_IDS = prioritizeCreatorRoster([
   'el-zozaat',
   'shad-el-habl',
-  'halim',
+  'mahmoud-el-sisy',
   'ahmed-karim',
   'heikal-twins',
   'bebeto',
@@ -59,7 +59,7 @@ const FOOD_IDS = prioritizeCreatorRoster(
     'amr-sherif',
     'moneesh',
     'tamer-el-gayar',
-    'zizo',
+    'sara-abdel-salam',
     'nadia-el-sayed',
   ],
   'mohamed-salah'
@@ -193,10 +193,10 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
               <div className="lg:col-span-6 grid grid-cols-2 gap-4">
                 <div className="aspect-[4/5] overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321]">
                   <img
-                    src="/assets/media/elzozaat-portrait.jpg"
-                    alt={isAr ? 'الزوزات' : 'El Zozaat'}
+                    src="/assets/media/group-mountain.jpg"
+                    alt={isAr ? 'الزوزات ومحمد الهجان' : 'El Zozaat and Mohamed El Hagan'}
                     loading="lazy"
-                    className="h-full w-full object-cover object-top"
+                    className="h-full w-full crop-letterbox"
                   />
                 </div>
                 <div className="aspect-[4/5] overflow-hidden rounded-[20px] border border-[#0D1321]/10 bg-[#0D1321] sm:mt-8">
@@ -261,14 +261,14 @@ export function TalentAndEntertainmentSections({ lang, content }: Props) {
               </div>
             </div>
 
-            {/* Authentic Travel Photography Mosaic */}
+            {/* Authentic Travel Photography Mosaic (Unique non-Paris travel shots) */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-12">
               <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">
                 <img
-                  src="/assets/media/elzozaat-paris.jpg"
-                  alt={isAr ? 'الزوزات أمام برج إيفل' : 'El Zozaat at the Eiffel Tower'}
+                  src="/assets/media/group-flight.jpg"
+                  alt={isAr ? 'الزوزات ومحمد الهجان على متن الرحلة' : 'El Zozaat and Mohamed El Hagan onboard'}
                   loading="lazy"
-                  className="h-full w-full object-cover object-top"
+                  className="h-full w-full crop-letterbox"
                 />
               </div>
               <div className="aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-[#0F172A]">

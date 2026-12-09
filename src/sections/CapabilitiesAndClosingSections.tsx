@@ -318,22 +318,22 @@ export function CapabilitiesAndClosingSections({
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 {[
                   {
-                    src: '/assets/media/kaab-dayer-poster.jpg',
+                    src: '/assets/gallery/gallery-platform.jpg',
                     caption: content.s21.mediaCaptions[0],
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/media/group-platform.jpg',
+                    src: '/assets/gallery/gallery-snow-duo.jpg',
                     caption: content.s21.mediaCaptions[1],
                     letterboxed: false,
                   },
                   {
-                    src: '/assets/media/group-snow-duo.jpg',
+                    src: '/assets/gallery/gallery-road.jpg',
                     caption: content.s21.mediaCaptions[2],
-                    letterboxed: false,
+                    letterboxed: true,
                   },
                   {
-                    src: '/assets/media/group-road.jpg',
+                    src: '/assets/gallery/gallery-airport-selfie.jpg',
                     caption: content.s21.mediaCaptions[3],
                     letterboxed: true,
                   },

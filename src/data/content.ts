@@ -212,10 +212,10 @@ export const CONTENT: Record<Language, PresentationContent> = {
       partnerSlotTitle: 'شعارات شركاء النجاح',
       partnerSlotDesc:
         'مساحة مخصصة لإضافة شعارات العلامات التجارية والشركاء الفعليين الموثّقين مباشرة دون تعديل تصميم الموقع.',
-      featuredProductionBadge: 'إنتاج وتعاون موثّق',
-      featuredProductionTitle: 'برنامج كعب داير — تجارب السفر والمحتوى الترفيهي',
+      featuredProductionBadge: 'معرض صور ProMedia',
+      featuredProductionTitle: 'معرض صور فريق ProMedia وصناع المحتوى',
       featuredProductionDesc:
-        'لقطات حقيقية من كواليس التصوير والإنتاج الميداني بمشاركة الزوزات ومحمد الهجان في رحلات دولية.',
+        'لقطات حقيقية موثّقة تجمع محمد الهجان والزوزات وفريق الإنتاج خلال جولات وتجارب التصوير الميداني.',
     },
     sectionsMeta: [
       { id: 'section-01', number: '01', shortTitle: 'الغلاف' },
@@ -622,10 +622,10 @@ export const CONTENT: Record<Language, PresentationContent> = {
       ],
       closingQuote: 'من الأفكار إلى الأثر الحقيقي.',
       mediaCaptions: [
-        'الملصق الرسمي لبرنامج كعب داير',
         'كواليس التصوير في المحطات الأوروبية',
         'لقطات ميدانية من الرحلات الشتوية',
         'تصوير مشترك مع الزوزات ومحمد الهجان',
+        'الزوزات ومحمد الهجان أثناء السفر',
       ],
     },
     s22: {
@@ -705,10 +705,10 @@ export const CONTENT: Record<Language, PresentationContent> = {
       partnerSlotTitle: 'Verified Partner Logos',
       partnerSlotDesc:
         'Dedicated space for official, verified partner brand logos — replaceable directly without altering the presentation layout.',
-      featuredProductionBadge: 'Verified Production & Collaboration',
-      featuredProductionTitle: 'Kaab Dayer — Travel & Entertainment Production',
+      featuredProductionBadge: 'ProMedia Photo Gallery',
+      featuredProductionTitle: 'ProMedia Team & Creator Photo Gallery',
       featuredProductionDesc:
-        'Authentic behind-the-scenes production photography featuring El Zozaat and Mohamed El Hagan on international travel shoots.',
+        'Authentic behind-the-scenes production photography featuring Mohamed El Hagan, El Zozaat, and the ProMedia team on international shoots.',
     },
     sectionsMeta: [
       { id: 'section-01', number: '01', shortTitle: 'Cover' },
@@ -1115,10 +1115,10 @@ export const CONTENT: Record<Language, PresentationContent> = {
       ],
       closingQuote: 'From Ideas to Impact.',
       mediaCaptions: [
-        'Kaab Dayer Official Show Key Art',
         'Behind the Scenes — European Rail Production',
         'On-Location Winter Travel Shoot',
         'Joint Production Featuring El Zozaat & Mohamed El Hagan',
+        'El Zozaat & Mohamed El Hagan on Tour',
       ],
     },
     s22: {
