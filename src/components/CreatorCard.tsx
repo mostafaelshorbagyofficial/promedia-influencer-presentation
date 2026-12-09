@@ -46,6 +46,39 @@ function SocialGlyph({ platform }: { platform: SocialLinkItem['platform'] }) {
       </svg>
     );
   }
+  if (platform === 'TikTok') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        className="h-3.5 w-3.5 shrink-0"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        aria-hidden="true"
+      >
+        <path
+          d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+  if (platform === 'YouTube') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        className="h-3.5 w-3.5 shrink-0"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        aria-hidden="true"
+      >
+        <rect x="2" y="5" width="20" height="14" rx="4" />
+        <polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none" />
+      </svg>
+    );
+  }
   return null;
 }
 
@@ -59,6 +92,7 @@ export function CreatorCard({
   const [imgError, setImgError] = useState(false);
   const name = lang === 'ar' ? creator.nameAr : creator.nameEn;
   const specialty = lang === 'ar' ? creator.specialtyAr : creator.specialtyEn;
+  const description = lang === 'ar' ? creator.descriptionAr : creator.descriptionEn;
   const initials = lang === 'ar' ? creator.initialsAr : creator.initialsEn;
 
   const isDark = theme === 'dark';
@@ -161,6 +195,15 @@ export function CreatorCard({
           >
             {specialty}
           </p>
+          {description && (
+            <p
+              className={`mt-2 text-xs leading-relaxed ${
+                isDark ? 'text-slate-300/90' : 'text-[#475569]'
+              }`}
+            >
+              {description}
+            </p>
+          )}
         </div>
 
         {links.length === 1 && (

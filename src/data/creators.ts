@@ -22,6 +22,9 @@ export interface CreatorProfile {
   /** Editorial specialty label (strictly separated by language) */
   specialtyAr: string;
   specialtyEn: string;
+  /** Optional creator bio/description (strictly separated by language) */
+  descriptionAr?: string;
+  descriptionEn?: string;
 }
 
 export const CREATORS: Record<string, CreatorProfile> = {
@@ -409,6 +412,31 @@ export const CREATORS: Record<string, CreatorProfile> = {
     socialPlatform: 'Instagram',
     specialtyAr: 'الطعام والمطاعم والوصفات',
     specialtyEn: 'Food, Culinary & Restaurants',
+  },
+  'mahmoud-zizo': {
+    id: 'mahmoud-zizo',
+    nameAr: 'محمود زيزو',
+    nameEn: 'Mahmoud Zizo',
+    initialsAr: 'مز',
+    initialsEn: 'MZ',
+    photo: '/assets/creators/mahmoud-zizo.jpg',
+    photoPosition: 'center 20%',
+    socialLinks: [
+      {
+        platform: 'TikTok',
+        url: 'https://www.tiktok.com/@zizo.1907',
+      },
+      {
+        platform: 'YouTube',
+        url: 'https://www.youtube.com/@mahmoudzizo1907',
+      },
+    ],
+    specialtyAr: 'الطعام والمطاعم وتجارب الأكل',
+    specialtyEn: 'Food & Restaurant Reviews',
+    descriptionAr:
+      'صانع محتوى متخصص في تجربة الأكلات، واستكشاف المطاعم والكافيهات، ومشاركة مراجعات وتجارب متنوعة للأماكن والأطعمة.',
+    descriptionEn:
+      'Food content creator specializing in restaurant and café discoveries, food experiences, and reviews of different dining spots.',
   },
   'ahmed-el-shafei': {
     id: 'ahmed-el-shafei',

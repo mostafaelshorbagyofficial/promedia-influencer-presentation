@@ -61,6 +61,7 @@ const FOOD_IDS = prioritizeCreatorRoster(
     'tamer-el-gayar',
     'sara-abdel-salam',
     'nadia-el-sayed',
+    'mahmoud-zizo',
   ],
   'mohamed-salah'
 );
